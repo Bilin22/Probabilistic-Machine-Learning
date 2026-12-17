@@ -1,16 +1,16 @@
 # Probabilistic Machine Learning Projects
 
-Three projects on probabilistic modelling and Bayesian inference, built from scratch in NumPy and PyTorch.
+Three mini projects on probabilistic modelling and Bayesian inference.
 
 ## Background
 
 A lot of interesting problems involve something that can't be observed directly, such as the clean version of a noisy image or how strong a football team really is. Probabilistic ML handles this by modelling how the observed data was generated, then working backwards with Bayes' rule. The result is a full picture of what's likely, including how uncertain it is.
 
-The hard part is that the exact answer is usually too expensive to compute. These projects explore the main workarounds: simple models where exact inference is cheap, message passing on graphs, MCMC sampling, and variational inference. Projects 2 and 3 apply different methods to the same football-rating problem, so they can be compared side by side.
+The hard part is that the exact answer is usually too expensive to compute. These projects explore the main workarounds: simple models where exact inference is cheap, message passing on graphs, MCMC sampling, and variational inference.
 
 ## 1. Naive Bayes on Pokémon Glyphs
 
-The project starts with a model simple enough to solve exactly. A Naive Bayes classifier learns to recognise Unown letters (28×28 Pokémon glyphs). Because it models how the images are generated, it can also create new glyphs and fill in missing pixels. A shorter warm-up part covers Bayesian decision-making and independence in graphical models.
+The project starts with a model simple enough to solve exactly. A Naive Bayes classifier learns to recognise Unown letters (28×28 Pokémon glyphs). Because it models how the images are generated, it can also create new glyphs and fill in missing pixels.
 
 **Methods**
 
