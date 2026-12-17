@@ -12,6 +12,8 @@ The hard part is that the exact answer is usually too expensive to compute. Thes
 
 The project starts with a model simple enough to solve exactly. A Naive Bayes classifier learns to recognise Unown letters (28×28 Pokémon glyphs). Because it models how the images are generated, it can also create new glyphs and fill in missing pixels. A shorter warm-up part covers Bayesian decision-making and independence in graphical models.
 
+**Methods**
+
 - Bernoulli Naive Bayes with maximum-likelihood and MAP (Beta prior) estimates
 - Sampling new images and imputing missing pixels
 - Gaussian Naive Bayes and decision theory
@@ -28,6 +30,8 @@ The project starts with a model simple enough to solve exactly. A Naive Bayes cl
 
 **Rating football teams.** The TrueSkill model estimates a hidden skill for each of 33 Premier League teams from 2,500 match results. The skills are sampled with MCMC.
 
+**Methods**
+
 - Loopy belief propagation with momentum on the messages
 - Metropolis–Hastings, Hamiltonian Monte Carlo and Langevin Monte Carlo
 
@@ -38,6 +42,8 @@ The project starts with a model simple enough to solve exactly. A Naive Bayes cl
 ## 3. Variational Inference & VAEs
 
 The project revisits the football ratings, but swaps MCMC for stochastic variational inference (SVI). SVI fits a simple Gaussian to each team's skill instead of sampling. The second part trains a variational autoencoder on a small 2-D dataset with three clusters.
+
+**Methods**
 
 - SVI with the reparameterisation trick and a Monte Carlo ELBO
 - Closed-form win probabilities, checked against sampling
