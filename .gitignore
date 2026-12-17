@@ -1,0 +1,17 @@
+# OS / editor
+.DS_Store
+.idea/
+
+# Jupyter
+.ipynb_checkpoints/
+.virtual_documents/
+
+# Documents and archives
+*.pdf
+*.html
+*.zip
+
+# Local-only material
+A4/
+project2/graph
+project2/*.png
