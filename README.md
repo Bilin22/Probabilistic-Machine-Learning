@@ -60,6 +60,5 @@ pip install numpy scipy torch pandas matplotlib seaborn scikit-learn tqdm wget
 jupyter notebook
 ```
 
-All outputs are saved, so there's no need to re-run anything just to read them.
 
-**Data:** [Unown-MNIST](https://github.com/lopeLH/unown-mnist) · [Premier League Matches](https://www.kaggle.com/datasets/evangower/premier-league-matches-19922022) (Kaggle) · **License:** [LICENSE](LICENSE)
+**Data:** [Unown-MNIST](https://github.com/lopeLH/unown-mnist) · [Premier League Matches](https://www.kaggle.com/datasets/evangower/premier-league-matches-19922022) (Kaggle)
